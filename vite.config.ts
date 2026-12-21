@@ -70,7 +70,7 @@ export default defineConfig({
             }
           },
           {
-            urlPattern: /^https:\/\/api-cdt\.junpgle\.me\/.*/i,
+            urlPattern: /^https:\/\/api-cdt\.junpgle\.(?:me|dev)\/.*/i,
             handler: 'NetworkFirst',
             options: {
               cacheName: 'api-cache',
