@@ -43,7 +43,7 @@ const loginToggleBtn = document.getElementById('loginToggleBtn') as HTMLButtonEl
 const loginSubmitBtn = document.getElementById('loginSubmitBtn') as HTMLButtonElement
 const turnstileContainer = document.getElementById('turnstileContainer') as HTMLDivElement
 
-const API_BASE = 'https://api-cdt.junpgle.me'
+const API_BASE = 'https://api-cdt.junpgle.dev'
 let currentEngine: Engine = 'bing'
 let debounceTimer: number | null = null
 let isRegisterMode = false
